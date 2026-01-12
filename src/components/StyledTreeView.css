@@ -1,0 +1,47 @@
+.tree-root {
+  list-style: none;
+  padding-left: 0;
+  font-family: Arial, sans-serif;
+}
+
+.node {
+  display: flex;
+  align-items: center;
+  margin: 4px 0;
+  padding: 6px 10px;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.node .label {
+  flex-grow: 1;
+  font-weight: bold;
+}
+
+.node .add {
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 2px 6px;
+  cursor: pointer;
+}
+
+.node .add:hover {
+  background-color: #115293;
+}
+
+.node.blue {
+  background-color: #e3f2fd;
+  border-left: 4px solid #1976d2;
+}
+
+.node.green {
+  background-color: #e8f5e9;
+  border-left: 4px solid #2e7d32;
+}
+
+ul {
+  list-style: none;
+  padding-left: 20px;
+}
